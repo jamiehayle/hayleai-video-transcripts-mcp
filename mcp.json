@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hayleai-transcripts": {
+      "url": "https://mcp.apify.com/?tools=hayleai/instagram-reels-transcript,hayleai/tiktok-transcript,hayleai/facebook-reels-transcript,hayleai/fast-whisper-transcriber"
+    }
+  }
+}
