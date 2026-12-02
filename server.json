@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jamiehayle/hayleai-video-transcripts",
+  "description": "Transcribe Instagram Reels, TikToks, Facebook Reels, YouTube and podcasts, with AI hook scores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/hayleai",
+  "repository": {
+    "url": "https://github.com/jamiehayle/hayleai-video-transcripts-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=hayleai/instagram-reels-transcript,hayleai/tiktok-transcript,hayleai/facebook-reels-transcript,hayleai/fast-whisper-transcriber"
+    }
+  ]
+}
